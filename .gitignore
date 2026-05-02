@@ -46,6 +46,11 @@
 .idea/**/dictionaries
 .idea/**/shelf
 
+.idea/
+*.iws
+*.iml
+*.ipr
+
 # AWS User-specific
 .idea/**/aws.xml
 
